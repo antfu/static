@@ -810,7 +810,7 @@
   {
     "name": "Julien Déramond",
     "login": "julien-deramond",
-    "avatar": "https://avatars.githubusercontent.com/u/17381666?u=158a0d0e70063516cbd6908aecd7b75bb6bd5c9d&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/17381666?u=1c796c178c0c6a4e070bf86c4934e880afbde1bc&v=4",
     "amount": 4,
     "link": "https://github.com/julien-deramond",
     "org": false
@@ -1120,14 +1120,6 @@
     "org": true
   },
   {
-    "name": "Diogo Esteves",
-    "login": "dgesteves",
-    "avatar": "https://avatars.githubusercontent.com/u/34245953?u=6b8bfdc102dae5929fbabc7f87e1a6963d4f9f5d&v=4",
-    "amount": 1,
-    "link": "https://github.com/dgesteves",
-    "org": false
-  },
-  {
     "name": "Fraser Brookhouse",
     "login": "fraserbrookhouse",
     "avatar": "https://avatars.githubusercontent.com/u/46921677?v=4",
@@ -1414,6 +1406,14 @@
     "amount": -1,
     "link": "https://opencollective.com/other-payment-processor-vendor",
     "org": true
+  },
+  {
+    "name": "Diogo Esteves",
+    "login": "dgesteves",
+    "avatar": "https://avatars.githubusercontent.com/u/34245953?u=6b8bfdc102dae5929fbabc7f87e1a6963d4f9f5d&v=4",
+    "amount": -1,
+    "link": "https://github.com/dgesteves",
+    "org": false
   },
   {
     "name": "Peter Gerhat",
@@ -2034,7 +2034,7 @@
   {
     "name": "Yongqi (Ari) He",
     "login": "heyq02",
-    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=133b18ea8b92c8ac197db4da2c72d68b5acb00b9&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=5ff0d592ce9d545c8ca5675bf7188d73a7f63ba4&v=4",
     "amount": -1,
     "link": "https://github.com/heyq02",
     "org": false
