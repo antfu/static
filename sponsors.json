@@ -1104,22 +1104,6 @@
     "org": false
   },
   {
-    "name": "Kredi",
-    "login": "kredi",
-    "avatar": "https://images.opencollective.com/kredi/c0a3b1f/logo/460.png",
-    "amount": 1,
-    "link": "https://opencollective.com/kredi",
-    "org": true
-  },
-  {
-    "name": "buonanotte immagini",
-    "login": "buonanotte-immagini",
-    "avatar": "https://images.opencollective.com/buonanotte-immagini/5de82aa/logo/460.png",
-    "amount": 1,
-    "link": "https://opencollective.com/buonanotte-immagini",
-    "org": true
-  },
-  {
     "name": "Fraser Brookhouse",
     "login": "fraserbrookhouse",
     "avatar": "https://avatars.githubusercontent.com/u/46921677?v=4",
@@ -1326,6 +1310,22 @@
     "amount": 0.8333333333333334,
     "link": "https://opencollective.com/ouuan",
     "org": false
+  },
+  {
+    "name": "Kredi",
+    "login": "kredi",
+    "avatar": "https://images.opencollective.com/kredi/c0a3b1f/logo/460.png",
+    "amount": -1,
+    "link": "https://opencollective.com/kredi",
+    "org": true
+  },
+  {
+    "name": "buonanotte immagini",
+    "login": "buonanotte-immagini",
+    "avatar": "https://images.opencollective.com/buonanotte-immagini/5de82aa/logo/460.png",
+    "amount": -1,
+    "link": "https://opencollective.com/buonanotte-immagini",
+    "org": true
   },
   {
     "name": "PHILIPPE ",
