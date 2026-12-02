@@ -40,14 +40,6 @@
     "org": false
   },
   {
-    "name": "JetBrains",
-    "login": "jetbrains",
-    "avatar": "https://images.opencollective.com/jetbrains/fe76f99/logo/460.png",
-    "amount": 150,
-    "link": "https://opencollective.com/jetbrains",
-    "org": true
-  },
-  {
     "name": "Mux",
     "login": "muxinc",
     "avatar": "https://avatars.githubusercontent.com/u/16199997?v=4",
@@ -1080,6 +1072,14 @@
     "org": false
   },
   {
+    "name": "Abhiram Shaji",
+    "login": "abhiramshaji-cyber",
+    "avatar": "https://avatars.githubusercontent.com/u/232398489?u=12484bf0644d475a9216ab914f2e078345d5a6bd&v=4",
+    "amount": 1,
+    "link": "https://github.com/abhiramshaji-cyber",
+    "org": false
+  },
+  {
     "name": "Lakshitha Dananjaya",
     "login": "devsoniclk",
     "avatar": "https://avatars.githubusercontent.com/u/37564347?u=29ff77dbdfbcc996bd3268c8fc33dc92fdbcbb14&v=4",
@@ -2034,7 +2034,7 @@
   {
     "name": "Yongqi (Ari) He",
     "login": "heyq02",
-    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=5ff0d592ce9d545c8ca5675bf7188d73a7f63ba4&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=0d8e35c91770318eed9d7e12c657c9331325ae31&v=4",
     "amount": -1,
     "link": "https://github.com/heyq02",
     "org": false
@@ -2094,6 +2094,14 @@
     "amount": -1,
     "link": "https://github.com/zhixiangyao",
     "org": false
+  },
+  {
+    "name": "JetBrains",
+    "login": "jetbrains",
+    "avatar": "https://images.opencollective.com/jetbrains/fe76f99/logo/460.png",
+    "amount": -1,
+    "link": "https://opencollective.com/jetbrains",
+    "org": true
   },
   {
     "name": "Ariel",
@@ -2976,22 +2984,6 @@
     "org": false
   },
   {
-    "name": "Anthony Fu",
-    "login": "antfu7",
-    "avatar": "https://images.opencollective.com/antfu7/9b1782b/avatar/460.png",
-    "amount": -1,
-    "link": "https://opencollective.com/antfu7",
-    "org": false
-  },
-  {
-    "name": "David Pena",
-    "login": "david-pena1",
-    "avatar": "https://images.opencollective.com/david-pena1/avatar/460.png",
-    "amount": -1,
-    "link": "https://opencollective.com/david-pena1",
-    "org": false
-  },
-  {
     "name": "Azat S.",
     "login": "azat_io",
     "avatar": "https://images.opencollective.com/azat_io/56830a5/avatar/460.png",
@@ -3005,6 +2997,22 @@
     "avatar": "https://images.opencollective.com/a1mersnow/a1cad52/avatar/460.png",
     "amount": -1,
     "link": "https://opencollective.com/a1mersnow",
+    "org": false
+  },
+  {
+    "name": "Anthony Fu",
+    "login": "antfu7",
+    "avatar": "https://images.opencollective.com/antfu7/9b1782b/avatar/460.png",
+    "amount": -1,
+    "link": "https://opencollective.com/antfu7",
+    "org": false
+  },
+  {
+    "name": "David Pena",
+    "login": "david-pena1",
+    "avatar": "https://images.opencollective.com/david-pena1/avatar/460.png",
+    "amount": -1,
+    "link": "https://opencollective.com/david-pena1",
     "org": false
   },
   {
@@ -4072,7 +4080,7 @@
     "org": false
   },
   {
-    "name": "Sean",
+    "name": "Sean Phan",
     "login": "seanphan",
     "avatar": "https://avatars.githubusercontent.com/u/5804000?u=cfe96776285945c2efee3d4c1746ba5aee79b230&v=4",
     "amount": -1,
