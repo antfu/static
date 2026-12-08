@@ -1112,14 +1112,6 @@
     "org": false
   },
   {
-    "name": "YKK",
-    "login": "ysknsid25",
-    "avatar": "https://avatars.githubusercontent.com/u/44870505?u=9e9dd01aa5bfe0fba3746492320c469bfd53d712&v=4",
-    "amount": 1,
-    "link": "https://github.com/ysknsid25",
-    "org": false
-  },
-  {
     "name": "Simão Gomes Viana",
     "login": "xdevs23",
     "avatar": "https://avatars.githubusercontent.com/u/6959245?u=3743f89c41baa1cff175c0ad33484533e0d05b02&v=4",
@@ -2032,9 +2024,17 @@
     "org": false
   },
   {
+    "name": "YKK",
+    "login": "ysknsid25",
+    "avatar": "https://avatars.githubusercontent.com/u/44870505?u=9e9dd01aa5bfe0fba3746492320c469bfd53d712&v=4",
+    "amount": -1,
+    "link": "https://github.com/ysknsid25",
+    "org": false
+  },
+  {
     "name": "Yongqi (Ari) He",
     "login": "heyq02",
-    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=cb089b4efa9650bb2e536977f559532c21b23c6f&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=e47e9ef8027b46a26c758ba751ad8c5ada903d5a&v=4",
     "amount": -1,
     "link": "https://github.com/heyq02",
     "org": false
