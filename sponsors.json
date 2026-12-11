@@ -1096,14 +1096,6 @@
     "org": false
   },
   {
-    "name": "IgorPuchacz",
-    "login": "IgorPuchacz",
-    "avatar": "https://avatars.githubusercontent.com/u/121315968?u=01832e39c2843f797a37b476dd746f51b65ec7df&v=4",
-    "amount": 1,
-    "link": "https://github.com/IgorPuchacz",
-    "org": false
-  },
-  {
     "name": "Fraser Brookhouse",
     "login": "fraserbrookhouse",
     "avatar": "https://avatars.githubusercontent.com/u/46921677?v=4",
@@ -1301,6 +1293,14 @@
     "avatar": "https://images.opencollective.com/ouuan/fce9809/avatar/460.png",
     "amount": 0.8333333333333334,
     "link": "https://opencollective.com/ouuan",
+    "org": false
+  },
+  {
+    "name": "IgorPuchacz",
+    "login": "IgorPuchacz",
+    "avatar": "https://avatars.githubusercontent.com/u/121315968?u=01832e39c2843f797a37b476dd746f51b65ec7df&v=4",
+    "amount": -1,
+    "link": "https://github.com/IgorPuchacz",
     "org": false
   },
   {
@@ -2034,7 +2034,7 @@
   {
     "name": "Yongqi (Ari) He",
     "login": "heyq02",
-    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=8d0eb188d97bbec511f8363efb0f394314862be1&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=16f6479f2e7bb9ebb9e124932563b23c1f26b4c7&v=4",
     "amount": -1,
     "link": "https://github.com/heyq02",
     "org": false
