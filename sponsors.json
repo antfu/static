@@ -408,14 +408,6 @@
     "org": false
   },
   {
-    "name": "Stefan",
-    "login": "okydk",
-    "avatar": "https://avatars.githubusercontent.com/u/5545171?u=ba1b5f5376949d6ab5a451c1587de028768904b1&v=4",
-    "amount": 8,
-    "link": "https://github.com/okydk",
-    "org": false
-  },
-  {
     "name": "Neil Mispelaar",
     "login": "neilmispelaar",
     "avatar": "https://avatars.githubusercontent.com/u/9325038?u=ddd89c1a68cd9397bfbad290587a54def0ebe529&v=4",
@@ -2032,9 +2024,9 @@
     "org": false
   },
   {
-    "name": "Yongqi (Ari) He",
+    "name": "贺知行",
     "login": "heyq02",
-    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=16f6479f2e7bb9ebb9e124932563b23c1f26b4c7&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/206218794?u=d47ad9ff44446a610d718076384b373119c74d0f&v=4",
     "amount": -1,
     "link": "https://github.com/heyq02",
     "org": false
@@ -2146,7 +2138,7 @@
   {
     "name": "Hendra Gunawan",
     "login": "JadlionHD",
-    "avatar": "https://avatars.githubusercontent.com/u/48410066?u=5292db48c0f356002fbac7491e28e894638f3bdd&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/48410066?u=29d4bca9d757f18cf30598cf2e5ee5bdb947f2b6&v=4",
     "amount": -1,
     "link": "https://github.com/JadlionHD",
     "org": false
@@ -4589,6 +4581,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/36164786?u=b7178304c950f1234cb7edb26594d9f507148a8c&v=4",
     "amount": -1,
     "link": "https://github.com/Jclong98",
+    "org": false
+  },
+  {
+    "name": "Stefan",
+    "login": "okydk",
+    "avatar": "https://avatars.githubusercontent.com/u/5545171?u=ba1b5f5376949d6ab5a451c1587de028768904b1&v=4",
+    "amount": -1,
+    "link": "https://github.com/okydk",
     "org": false
   },
   {
@@ -7970,7 +7970,7 @@
   {
     "name": "Narcis Bugeag",
     "login": "leonardssh",
-    "avatar": "https://avatars.githubusercontent.com/u/35312043?u=6e9d0da3d6bdacc43f8cff77c6158907cbe42ad9&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/35312043?u=f0b6324cbccd7630b56885d0fa9fed9b863da97f&v=4",
     "amount": -1,
     "link": "https://github.com/leonardssh",
     "org": false
